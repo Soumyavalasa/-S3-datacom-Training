@@ -1,0 +1,60 @@
+import React, { useState } from "react";
+
+function App() {
+    const [todos, setTodos] = useState(
+        JSON.parse(localStorage.getItem("todos")) || []
+    );
+    const [text, setText] = useState("");
+
+    const save = (newTodos) => {
+        setTodos(newTodos);
+        localStorage.setItem("todos", JSON.stringify(newTodos));
+    };
+
+    const addTodo = (e) => {
+        e.preventDefault();
+        if (text === "") return;
+
+        save([...todos, { id: Date.now(), text: text, done: false }]);
+        setText("");
+    };
+
+    const toggleTodo = (id) => {
+        save(todos.map((t) => (t.id === id ? { ...t, done: !t.done } : t)));
+    };
+
+    const deleteTodo = (id) => {
+        save(todos.filter((t) => t.id !== id));
+    };
+
+    return (
+        <div>
+            <h1>My Todo</h1>
+
+            <form onSubmit={addTodo}>
+                <input
+                    value={text}
+                    onChange={(e) => setText(e.target.value)}
+                    placeholder="Enter a task"
+                />
+                <button type="submit">Add</button>
+            </form>
+
+            <ul>
+                {todos.map((t) => (
+                    <li key={t.id}>
+                        <input
+                            type="checkbox"
+                            checked={t.done}
+                            onChange={() => toggleTodo(t.id)}
+                        />
+                        {t.done ? <s>{t.text}</s> : t.text}
+                        <button onClick={() => deleteTodo(t.id)}>Delete</button>
+                    </li>
+                ))}
+            </ul>
+        </div>
+    );
+}
+
+export default App;
