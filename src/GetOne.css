@@ -1,0 +1,144 @@
+
+.getone-container {
+    padding: 35px 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.getone-card {
+    width: 100%;
+    max-width: 1100px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    border-top: 5px solid #2563eb;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+}
+
+.getone-card h2 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.getone-subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.search-box button {
+    padding: 13px 25px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.search-box button:hover {
+    background: #1e40af;
+}
+
+.search-box button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.getone-message {
+    margin: 20px auto;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    max-width: 600px;
+}
+
+.getone-message.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.getone-message.error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.invoice-section {
+    margin-top: 35px;
+}
+
+.invoice-section h3 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+.invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.invoice-table th {
+    background: #1e40af;
+    color: white;
+    padding: 14px 10px;
+    font-size: 13px;
+}
+
+.invoice-table td {
+    padding: 14px 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.invoice-table tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+.final-bill {
+    color: #15803d;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+
+    .getone-card {
+        padding: 15px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box button {
+        width: 100%;
+    }
+
+    .invoice-section {
+        overflow-x: auto;
+    }
+
+    .invoice-table {
+        min-width: 850px;
+    }
+}

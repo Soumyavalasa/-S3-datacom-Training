@@ -1,13 +1,14 @@
-const Home = () => (
-  <div className="hero">
-    <h1>S3 DATACOM SOLUTIONS</h1>
-    <h3>CONNECT • INTEGRATE • TRANSFORM</h3>
-    <p>
-      AI-driven applications that simplify everyday life for citizens and give
-      local businesses the tools to thrive. Built in Hyderabad, India.
-    </p>
-    <button>Talk to us ↗</button>
-  </div>
-);
+import React from "react";  
+const Home=()=>{
 
+    return(<>
+    <h4>Welcome To Product Invoice Application Home page</h4>
+    <h4>About</h4>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+        At minus minima ad quasi quaerat voluptas, dolorum 
+        architecto itaque commodi deleniti incidunt similique 
+        nisi adipisci nostrum suscipit voluptate nam officia enim?</p>
+    
+    </>)
+}
 export default Home;

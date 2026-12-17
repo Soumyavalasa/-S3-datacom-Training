@@ -1,0 +1,93 @@
+
+.delete-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+.delete-card {
+    width: 100%;
+    max-width: 480px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    border-top: 5px solid #dc2626;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+.delete-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.delete-card h2 {
+    color: #991b1b;
+    margin-bottom: 10px;
+}
+
+.delete-subtitle {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.delete-card label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.delete-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.delete-card input:focus {
+    border-color: #dc2626;
+    box-shadow: 0 0 5px rgba(220,38,38,0.3);
+}
+
+.delete-card button {
+    width: 100%;
+    background-color: #dc2626;
+    color: white;
+    padding: 13px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.delete-card button:hover {
+    background-color: #991b1b;
+}
+
+.delete-message {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+.delete-message.success {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.delete-message.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.delete-message h3 {
+    margin-bottom: 8px;
+}

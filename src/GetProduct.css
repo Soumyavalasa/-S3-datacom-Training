@@ -1,0 +1,131 @@
+
+.getall-container {
+    width: 100%;
+    padding: 30px 15px;
+}
+
+.getall-card {
+    width: 100%;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    border-top: 5px solid #2563eb;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+}
+
+.getall-card h2 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.getall-subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.product-count {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.product-count span {
+    color: #15803d;
+    font-size: 20px;
+    margin-left: 5px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    min-width: 850px;
+}
+
+.product-table th {
+    background: #1e40af;
+    color: white;
+    padding: 15px 10px;
+    font-size: 13px;
+}
+
+.product-table td {
+    padding: 14px 10px;
+    border: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+.product-table tbody tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+.product-table tbody tr:hover {
+    background: #dbeafe;
+}
+
+.final-amount {
+    color: #15803d;
+    font-weight: bold;
+}
+
+.loading-message {
+    text-align: center;
+    color: #2563eb;
+    padding: 25px;
+}
+
+.error-message {
+    background: #fee2e2;
+    color: #991b1b;
+    padding: 15px;
+    border-radius: 6px;
+    margin: 20px 0;
+}
+
+.refresh-button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.refresh-button:hover {
+    background: #1e40af;
+}
+
+.refresh-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+
+    .getall-card {
+        padding: 15px;
+    }
+
+    .getall-card h2 {
+        font-size: 23px;
+    }
+
+    .product-table {
+        min-width: 850px;
+    }
+}
