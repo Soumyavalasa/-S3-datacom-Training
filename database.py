@@ -1,27 +1,20 @@
-from sqlalchemy import create_engine
-from sqlalchemy.orm import sessionmaker, declarative_base
+from sqlalchemy import create_engine, text
+from sqlalchemy.orm import declarative_base, sessionmaker
 
-# SQLite Database Connection URL
-DATABASE_URL = "sqlite:///./mydb.db"
+SERVER_URL = "mysql+pymysql://root:root@localhost:3306"
+DATABASE_URL = f"{SERVER_URL}/student_new"
 
-# Create Database Engine
-engine = create_engine(
-    DATABASE_URL,
-    echo=True,
-    connect_args={"check_same_thread": False}
-)
+# Create the database if it doesn't exist
+server_engine = create_engine(SERVER_URL)
+with server_engine.connect() as conn:
+    conn.execute(text("CREATE DATABASE IF NOT EXISTS student_new"))
+server_engine.dispose()
 
-# Create Database Session
-SessionLocal = sessionmaker(
-    autocommit=False,
-    autoflush=False,
-    bind=engine
-)
-
-# Create Base Class for Models
+engine = create_engine(DATABASE_URL, echo=True)
+SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 Base = declarative_base()
 
-# Database Dependency
+
 def get_db():
     db = SessionLocal()
     try:
